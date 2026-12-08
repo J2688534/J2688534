@@ -12,7 +12,7 @@
 
 - 🎓 Completed the **ALX Back-End and Front-End Developer Program**  
 - 🤖 Graduated from the **ALX AICE Program** – exploring the real-world power of AI  
-- 💻 Skilled in **HTML, CSS, JavaScript, Python**, and backend systems  
+- 💻 CUrrently pursuing **HTML, CSS, JavaScript, Python**, and backend systems  
 - 🌟 Passionate about the **revolutionary impact of technology**  
 - 🤝 Background in **customer service & hospitality**, bringing empathy and adaptability to tech  
 - 🚀 When I commit to something, I go all in. Focused, driven, and always learning  
